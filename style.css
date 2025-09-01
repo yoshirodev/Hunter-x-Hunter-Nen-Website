@@ -1,0 +1,130 @@
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #333333;
+    display: flex;             
+    justify-content: center;     
+}
+
+ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.desc {
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    height: 45vh;         
+}
+
+.cont {
+    padding: 20px;
+    width: 600px;
+}
+
+.title {
+    text-align: center;
+}
+
+.pg {
+    text-align: justify;
+}
+
+.main {
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    height: 100vh;         
+}
+
+.home {
+    position: relative;             
+    background-image: url(img/hexagon.png);
+    background-size: contain;        
+    background-position: center;
+    background-repeat: no-repeat;
+    aspect-ratio: 1 / 1;             
+    width: 80vmin;                  
+    margin: auto;
+}
+
+.types {
+    position: absolute;
+    background-color: #ffffff;
+    border: 5px solid black;
+    border-radius: 50%;
+    height: 20%;
+    width: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transition: transform .2s;
+}
+
+.links {
+    text-decoration: none;
+    color: black;
+}
+
+.types:nth-child(1) { 
+    top: 19%; 
+    left: 50%; 
+    transform: translate(-50%, -50%); 
+} 
+.types:nth-child(2) { 
+    top: 35%; 
+    right: 22%; 
+    transform: translate(50%, -50%); 
+} 
+.types:nth-child(3) { 
+    bottom: 35%; 
+    right: 22%; 
+    transform: translate(50%, 50%); 
+} 
+.types:nth-child(4) { 
+    bottom: 19%; 
+    left: 50%; 
+    transform: translate(-50%, 50%); 
+}
+.types:nth-child(5) { 
+    bottom: 35%; 
+    left: 22%; 
+    transform: translate(-50%, 50%); 
+} 
+.types:nth-child(6) { 
+    top: 35%; 
+    left: 22%; 
+    transform: translate(-50%, -50%); 
+} 
+
+.types:nth-child(1):hover { 
+    transform: translate(-50%, -50%) scale(1.3); 
+    background-color: green;
+}
+.types:nth-child(2):hover { 
+    transform: translate(50%, -50%) scale(1.3); 
+    background-color: purple;
+}
+.types:nth-child(3):hover { 
+    transform: translate(50%, 50%) scale(1.3); 
+    background-color: red;
+}
+.types:nth-child(4):hover { 
+    transform: translate(-50%, 50%) scale(1.3); 
+    background-color: blue;
+}
+.types:nth-child(5):hover { 
+    transform: translate(-50%, 50%) scale(1.3); 
+    background-color: gray;
+}
+.types:nth-child(6):hover { 
+    transform: translate(-50%, -50%) scale(1.3); 
+    background-color: yellow;
+}
+
