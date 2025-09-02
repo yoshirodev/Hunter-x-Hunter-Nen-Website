@@ -17,8 +17,7 @@ ul li a {
 
 .desc {
     display: flex;
-    justify-content: center; 
-    align-items: center;    
+    justify-content: center;   
     height: 45vh;         
 }
 
